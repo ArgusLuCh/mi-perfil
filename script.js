@@ -32,7 +32,7 @@ const tareas = [
   { id: 2, nombre: "Aprender JavaScript", completada: true },
   { id: 3, nombre: "Hacer mi primer CRUD", completada: false },
   { id: 4, nombre: "Hacer una pagina web", completada: false },
-  { id: 5, nombre: "Subir una pagina web funcional", completada: false }
+  { id: 5, nombre: "Subir una pagina web funcional", completada: false },
   { id: 6, nombre: "Crear un repo en github", completada: false }
 ];
 
